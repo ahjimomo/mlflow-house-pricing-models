@@ -15,6 +15,16 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
+## MLflow Tracking UI
+
+This project setups your mlflow tracking locally in the jupyter script. 
+
+To launch the MLflow UI locally:
+
+```bash
+mlflow ui
+```
+
 ## Remarks
 As this is a sample project to build and fine-tune a Random Forest Regressor using MLFlow to track the different models. We are not setting up the experiment names or performing any extensive EDA for this project. 
 
