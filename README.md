@@ -15,4 +15,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## Others
+## Remarks
+As this is a sample project to build and fine-tune a Random Forest Regressor using MLFlow to track the different models. We are not setting up the experiment names or performing any extensive EDA for this project. 
+
+You may wish to use the project to understand how MLFlow can work for you for model tracking purposes.
